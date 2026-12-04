@@ -77,7 +77,7 @@ jobs:
                   raise SystemExit("Cannot set public visibility (HTTP " + str(error.code) + "). A project administrator must set Administration > Permissions > Public; do not grant a broad token just for CI.")
           PY
       - name: Analyze and wait for the quality gate
-        uses: SonarSource/sonarqube-scan-action@4d1dc0c91ee400dcf8a6dddf2f705ac36542e304
+        uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16
         with:
           args: >
             -Dsonar.projectKey=${{ github.event.repository.name }}
